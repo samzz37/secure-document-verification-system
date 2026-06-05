@@ -1,0 +1,41 @@
+The alert display section needs to be fixed.
+
+Replace lines 1066-1082 in admin_dashboard.php:
+
+OLD:
+                                <td>
+                                    <?php if (!empty($row['alert_message'])): ?>
+                                        <?php 
+                                        $alert_msg = $row['alert_message'];
+                                        $is_danger = stripos($alert_msg, 'Danger') !== false;
+                                        $alert_icon = $is_danger ? '🚫' : '✅';
+                                        ?>
+                                        <span 
+                                            class="<?php echo $is_danger ? 'alert-danger' : 'alert-safe'; ?>"
+                                            style="cursor: pointer;"
+                                            onclick="showAlertInfo('<?php echo htmlspecialchars($row['file_name']); ?>', '<?php echo htmlspecialchars($alert_msg); ?>')">
+                                            <?php 
+                                            echo strlen($alert_msg) > 20 ? substr($alert_msg, 0, 20) . '...' : $alert_msg;
+                                            ?>
+                                        </span>
+                                    <?php else: ?>
+                                        <span class="alert-safe">-</span>
+                                    <?php endif; ?>
+                                </td>
+
+NEW:
+                                <td>
+                                    <?php if (!empty($row['alert_message'])): 
+                                        $alert_msg = $row['alert_message'];
+                                        $is_danger = stripos($alert_msg, 'Danger') !== false;
+                                        $alertCls = $is_danger ? 'alert-danger' : 'alert-safe';
+                                    ?>
+                                        <span class="<?php echo $alertCls; ?>" style="cursor: pointer;" onclick="showAlertInfo('<?php echo htmlspecialchars($row['file_name']); ?>', '<?php echo htmlspecialchars($alert_msg); ?>')">
+                                            <?php echo strlen($alert_msg) > 20 ? substr($alert_msg, 0, 20) . '...' : $alert_msg; ?>
+                                        </span>
+                                    <?php else: ?>
+                                        <span class="alert-safe">-</span>
+                                    <?php endif; ?>
+                                </td>
+
+Do the same for manager_dashboard.php (same lines).

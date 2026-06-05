@@ -1,0 +1,30 @@
+Python Libraries Required
+1️⃣ mysql-connector-python
+pip install mysql-connector-python
+📌 Use:
+Python → MySQL database-ல alerts / hash values insert பண்ண
+2️⃣ PyPDF2
+pip install PyPDF2
+📌 Use:
+PDF file corrupted / invalid PDF check பண்ண
+3️⃣ hashlib (Built-in)
+No installation required
+📌 Use:
+Duplicate file detect பண்ண (SHA-256 hash)
+4️⃣ os (Built-in)
+No installation required
+📌 Use:
+Uploads folder-ல files read பண்ண
+5️⃣ sys (Optional – Built-in)
+No installation required
+📌 Use:
+Script control / exit handling (optional)
+Verify Installed Libraries
+pip list
+For Project Report – Short Line
+Python libraries such as PyPDF2 and mysql-connector-python are used to verify documents, detect corruption and duplicates, and store alerts in the database.
+Summary (checklist):
+✅ mysql-connector-python
+✅ PyPDF2
+✅ hashlib (built-in)
+✅ os (built-in)

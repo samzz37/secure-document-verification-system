@@ -1,0 +1,442 @@
+Microsoft Windows [Version 10.0.26100.4484]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Users\JOHNS ANITHA.V>py --version
+Python 3.13.3
+
+C:\Users\JOHNS ANITHA.V>py -m pip --version
+pip 25.0.1 from C:\Users\JOHNS ANITHA.V\AppData\Local\Programs\Python\Python313\Lib\site-packages\pip (python 3.13)
+
+C:\Users\JOHNS ANITHA.V>py -m pip install mysql-connector-python
+Collecting mysql-connector-python
+  Downloading mysql_connector_python-9.6.0-cp313-cp313-win_amd64.whl.metadata (11 kB)
+Downloading mysql_connector_python-9.6.0-cp313-cp313-win_amd64.whl (16.5 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 16.5/16.5 MB 975.1 kB/s eta 0:00:00
+Installing collected packages: mysql-connector-python
+Successfully installed mysql-connector-python-9.6.0
+
+[notice] A new release of pip is available: 25.0.1 -> 26.0.1
+[notice] To update, run: C:\Users\JOHNS ANITHA.V\AppData\Local\Programs\Python\Python313\python.exe -m pip install --upgrade pip
+
+C:\Users\JOHNS ANITHA.V>py -m pip install PyPDF2
+Collecting PyPDF2
+  Downloading pypdf2-3.0.1-py3-none-any.whl.metadata (6.8 kB)
+Downloading pypdf2-3.0.1-py3-none-any.whl (232 kB)
+Installing collected packages: PyPDF2
+Successfully installed PyPDF2-3.0.1
+
+[notice] A new release of pip is available: 25.0.1 -> 26.0.1
+[notice] To update, run: C:\Users\JOHNS ANITHA.V\AppData\Local\Programs\Python\Python313\python.exe -m pip install --upgrade pip
+
+C:\Users\JOHNS ANITHA.V>pip --version
+'pip' is not recognized as an internal or external command,
+operable program or batch file.
+
+C:\Users\JOHNS ANITHA.V>python -m ensurepip --upgrade
+Python was not found; run without arguments to install from the Microsoft Store, or disable this shortcut from Settings > Apps > Advanced app settings > App execution aliases.
+
+C:\Users\JOHNS ANITHA.V>pip list
+'pip' is not recognized as an internal or external command,
+operable program or batch file.
+
+C:\Users\JOHNS ANITHA.V>py -m pip list
+Package                Version
+---------------------- -------
+mysql-connector-python 9.6.0
+pip                    25.0.1
+PyPDF2                 3.0.1
+
+C:\Users\JOHNS ANITHA.V>py -m pip install python -docx
+
+Usage:
+  C:\Users\JOHNS ANITHA.V\AppData\Local\Programs\Python\Python313\python.exe -m pip install [options] <requirement specifier> [package-index-options] ...
+  C:\Users\JOHNS ANITHA.V\AppData\Local\Programs\Python\Python313\python.exe -m pip install [options] -r <requirements file> [package-index-options] ...
+  C:\Users\JOHNS ANITHA.V\AppData\Local\Programs\Python\Python313\python.exe -m pip install [options] [-e] <vcs project url> ...
+  C:\Users\JOHNS ANITHA.V\AppData\Local\Programs\Python\Python313\python.exe -m pip install [options] [-e] <local project path> ...
+  C:\Users\JOHNS ANITHA.V\AppData\Local\Programs\Python\Python313\python.exe -m pip install [options] <archive url/path> ...
+
+no such option: -d
+
+C:\Users\JOHNS ANITHA.V>py -m pip install pillow
+Collecting pillow
+  Downloading pillow-12.1.1-cp313-cp313-win_amd64.whl.metadata (9.0 kB)
+Downloading pillow-12.1.1-cp313-cp313-win_amd64.whl (7.0 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7.0/7.0 MB 544.6 kB/s eta 0:00:00
+Installing collected packages: pillow
+Successfully installed pillow-12.1.1
+
+[notice] A new release of pip is available: 25.0.1 -> 26.0.1
+[notice] To update, run: C:\Users\JOHNS ANITHA.V\AppData\Local\Programs\Python\Python313\python.exe -m pip install --upgrade pip
+
+C:\Users\JOHNS ANITHA.V>py -m pip install pdfplumber
+Collecting pdfplumber
+  Downloading pdfplumber-0.11.9-py3-none-any.whl.metadata (43 kB)
+Collecting pdfminer.six==20251230 (from pdfplumber)
+  Downloading pdfminer_six-20251230-py3-none-any.whl.metadata (4.3 kB)
+Requirement already satisfied: Pillow>=9.1 in c:\users\johns anitha.v\appdata\local\programs\python\python313\lib\site-packages (from pdfplumber) (12.1.1)
+Collecting pypdfium2>=4.18.0 (from pdfplumber)
+  Downloading pypdfium2-5.4.0-py3-none-win_amd64.whl.metadata (67 kB)
+Collecting charset-normalizer>=2.0.0 (from pdfminer.six==20251230->pdfplumber)
+  Downloading charset_normalizer-3.4.4-cp313-cp313-win_amd64.whl.metadata (38 kB)
+Collecting cryptography>=36.0.0 (from pdfminer.six==20251230->pdfplumber)
+  Downloading cryptography-46.0.5-cp311-abi3-win_amd64.whl.metadata (5.7 kB)
+Collecting cffi>=2.0.0 (from cryptography>=36.0.0->pdfminer.six==20251230->pdfplumber)
+  Downloading cffi-2.0.0-cp313-cp313-win_amd64.whl.metadata (2.6 kB)
+Collecting pycparser (from cffi>=2.0.0->cryptography>=36.0.0->pdfminer.six==20251230->pdfplumber)
+  Downloading pycparser-3.0-py3-none-any.whl.metadata (8.2 kB)
+Downloading pdfplumber-0.11.9-py3-none-any.whl (60 kB)
+Downloading pdfminer_six-20251230-py3-none-any.whl (6.6 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.6/6.6 MB 1.1 MB/s eta 0:00:00
+Downloading pypdfium2-5.4.0-py3-none-win_amd64.whl (3.1 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.1/3.1 MB 1.4 MB/s eta 0:00:00
+Downloading charset_normalizer-3.4.4-cp313-cp313-win_amd64.whl (107 kB)
+Downloading cryptography-46.0.5-cp311-abi3-win_amd64.whl (3.5 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.5/3.5 MB 691.3 kB/s eta 0:00:00
+Downloading cffi-2.0.0-cp313-cp313-win_amd64.whl (183 kB)
+Downloading pycparser-3.0-py3-none-any.whl (48 kB)
+Installing collected packages: pypdfium2, pycparser, charset-normalizer, cffi, cryptography, pdfminer.six, pdfplumber
+  WARNING: The script pypdfium2.exe is installed in 'C:\Users\JOHNS ANITHA.V\AppData\Local\Programs\Python\Python313\Scripts' which is not on PATH.
+  Consider adding this directory to PATH or, if you prefer to suppress this warning, use --no-warn-script-location.
+  WARNING: The script normalizer.exe is installed in 'C:\Users\JOHNS ANITHA.V\AppData\Local\Programs\Python\Python313\Scripts' which is not on PATH.
+  Consider adding this directory to PATH or, if you prefer to suppress this warning, use --no-warn-script-location.
+  WARNING: The script pdfplumber.exe is installed in 'C:\Users\JOHNS ANITHA.V\AppData\Local\Programs\Python\Python313\Scripts' which is not on PATH.
+  Consider adding this directory to PATH or, if you prefer to suppress this warning, use --no-warn-script-location.
+Successfully installed cffi-2.0.0 charset-normalizer-3.4.4 cryptography-46.0.5 pdfminer.six-20251230 pdfplumber-0.11.9 pycparser-3.0 pypdfium2-5.4.0
+
+[notice] A new release of pip is available: 25.0.1 -> 26.0.1
+[notice] To update, run: C:\Users\JOHNS ANITHA.V\AppData\Local\Programs\Python\Python313\python.exe -m pip install --upgrade pip
+
+C:\Users\JOHNS ANITHA.V>py -m pip install python-docx
+Collecting python-docx
+  Downloading python_docx-1.2.0-py3-none-any.whl.metadata (2.0 kB)
+Collecting lxml>=3.1.0 (from python-docx)
+  Downloading lxml-6.0.2-cp313-cp313-win_amd64.whl.metadata (3.7 kB)
+Collecting typing_extensions>=4.9.0 (from python-docx)
+  Downloading typing_extensions-4.15.0-py3-none-any.whl.metadata (3.3 kB)
+Downloading python_docx-1.2.0-py3-none-any.whl (252 kB)
+Downloading lxml-6.0.2-cp313-cp313-win_amd64.whl (4.0 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.0/4.0 MB 2.3 MB/s eta 0:00:00
+Downloading typing_extensions-4.15.0-py3-none-any.whl (44 kB)
+Installing collected packages: typing_extensions, lxml, python-docx
+Successfully installed lxml-6.0.2 python-docx-1.2.0 typing_extensions-4.15.0
+
+[notice] A new release of pip is available: 25.0.1 -> 26.0.1
+[notice] To update, run: C:\Users\JOHNS ANITHA.V\AppData\Local\Programs\Python\Python313\python.exe -m pip install --upgrade pip
+
+C:\Users\JOHNS ANITHA.V>py -m pip install textdistance
+Collecting textdistance
+  Downloading textdistance-4.6.3-py3-none-any.whl.metadata (18 kB)
+Downloading textdistance-4.6.3-py3-none-any.whl (31 kB)
+Installing collected packages: textdistance
+Successfully installed textdistance-4.6.3
+
+[notice] A new release of pip is available: 25.0.1 -> 26.0.1
+[notice] To update, run: C:\Users\JOHNS ANITHA.V\AppData\Local\Programs\Python\Python313\python.exe -m pip install --upgrade pip
+
+C:\Users\JOHNS ANITHA.V>py -m pip install scikit -learn
+
+Usage:
+  C:\Users\JOHNS ANITHA.V\AppData\Local\Programs\Python\Python313\python.exe -m pip install [options] <requirement specifier> [package-index-options] ...
+  C:\Users\JOHNS ANITHA.V\AppData\Local\Programs\Python\Python313\python.exe -m pip install [options] -r <requirements file> [package-index-options] ...
+  C:\Users\JOHNS ANITHA.V\AppData\Local\Programs\Python\Python313\python.exe -m pip install [options] [-e] <vcs project url> ...
+  C:\Users\JOHNS ANITHA.V\AppData\Local\Programs\Python\Python313\python.exe -m pip install [options] [-e] <local project path> ...
+  C:\Users\JOHNS ANITHA.V\AppData\Local\Programs\Python\Python313\python.exe -m pip install [options] <archive url/path> ...
+
+no such option: -l
+
+C:\Users\JOHNS ANITHA.V>py -m pip install nltk
+Collecting nltk
+  Downloading nltk-3.9.2-py3-none-any.whl.metadata (3.2 kB)
+Collecting click (from nltk)
+  Downloading click-8.3.1-py3-none-any.whl.metadata (2.6 kB)
+Collecting joblib (from nltk)
+  Downloading joblib-1.5.3-py3-none-any.whl.metadata (5.5 kB)
+Collecting regex>=2021.8.3 (from nltk)
+  Downloading regex-2026.1.15-cp313-cp313-win_amd64.whl.metadata (41 kB)
+Collecting tqdm (from nltk)
+  Downloading tqdm-4.67.3-py3-none-any.whl.metadata (57 kB)
+Collecting colorama (from click->nltk)
+  Downloading colorama-0.4.6-py2.py3-none-any.whl.metadata (17 kB)
+Downloading nltk-3.9.2-py3-none-any.whl (1.5 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.5/1.5 MB 556.7 kB/s eta 0:00:00
+Downloading regex-2026.1.15-cp313-cp313-win_amd64.whl (277 kB)
+Downloading click-8.3.1-py3-none-any.whl (108 kB)
+Downloading joblib-1.5.3-py3-none-any.whl (309 kB)
+Downloading tqdm-4.67.3-py3-none-any.whl (78 kB)
+Downloading colorama-0.4.6-py2.py3-none-any.whl (25 kB)
+Installing collected packages: regex, joblib, colorama, tqdm, click, nltk
+  WARNING: The script tqdm.exe is installed in 'C:\Users\JOHNS ANITHA.V\AppData\Local\Programs\Python\Python313\Scripts' which is not on PATH.
+  Consider adding this directory to PATH or, if you prefer to suppress this warning, use --no-warn-script-location.
+  WARNING: The script nltk.exe is installed in 'C:\Users\JOHNS ANITHA.V\AppData\Local\Programs\Python\Python313\Scripts' which is not on PATH.
+  Consider adding this directory to PATH or, if you prefer to suppress this warning, use --no-warn-script-location.
+Successfully installed click-8.3.1 colorama-0.4.6 joblib-1.5.3 nltk-3.9.2 regex-2026.1.15 tqdm-4.67.3
+
+[notice] A new release of pip is available: 25.0.1 -> 26.0.1
+[notice] To update, run: C:\Users\JOHNS ANITHA.V\AppData\Local\Programs\Python\Python313\python.exe -m pip install --upgrade pip
+
+C:\Users\JOHNS ANITHA.V>py -m pip install scikit-learn
+Collecting scikit-learn
+  Downloading scikit_learn-1.8.0-cp313-cp313-win_amd64.whl.metadata (11 kB)
+Collecting numpy>=1.24.1 (from scikit-learn)
+  Downloading numpy-2.4.2-cp313-cp313-win_amd64.whl.metadata (6.6 kB)
+Collecting scipy>=1.10.0 (from scikit-learn)
+  Downloading scipy-1.17.0-cp313-cp313-win_amd64.whl.metadata (60 kB)
+Requirement already satisfied: joblib>=1.3.0 in c:\users\johns anitha.v\appdata\local\programs\python\python313\lib\site-packages (from scikit-learn) (1.5.3)
+Collecting threadpoolctl>=3.2.0 (from scikit-learn)
+  Downloading threadpoolctl-3.6.0-py3-none-any.whl.metadata (13 kB)
+Downloading scikit_learn-1.8.0-cp313-cp313-win_amd64.whl (8.0 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 8.0/8.0 MB 1.8 MB/s eta 0:00:00
+Downloading numpy-2.4.2-cp313-cp313-win_amd64.whl (12.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.3/12.3 MB 858.7 kB/s eta 0:00:00
+Downloading scipy-1.17.0-cp313-cp313-win_amd64.whl (36.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 36.3/36.3 MB 1.1 MB/s eta 0:00:00
+Downloading threadpoolctl-3.6.0-py3-none-any.whl (18 kB)
+Installing collected packages: threadpoolctl, numpy, scipy, scikit-learn
+  WARNING: The scripts f2py.exe and numpy-config.exe are installed in 'C:\Users\JOHNS ANITHA.V\AppData\Local\Programs\Python\Python313\Scripts' which is not on PATH.
+  Consider adding this directory to PATH or, if you prefer to suppress this warning, use --no-warn-script-location.
+Successfully installed numpy-2.4.2 scikit-learn-1.8.0 scipy-1.17.0 threadpoolctl-3.6.0
+
+[notice] A new release of pip is available: 25.0.1 -> 26.0.1
+[notice] To update, run: C:\Users\JOHNS ANITHA.V\AppData\Local\Programs\Python\Python313\python.exe -m pip install --upgrade pip
+
+C:\Users\JOHNS ANITHA.V>py -m pip list
+Package                Version
+---------------------- ---------
+cffi                   2.0.0
+charset-normalizer     3.4.4
+click                  8.3.1
+colorama               0.4.6
+cryptography           46.0.5
+joblib                 1.5.3
+lxml                   6.0.2
+mysql-connector-python 9.6.0
+nltk                   3.9.2
+numpy                  2.4.2
+pdfminer.six           20251230
+pdfplumber             0.11.9
+pillow                 12.1.1
+pip                    25.0.1
+pycparser              3.0
+PyPDF2                 3.0.1
+pypdfium2              5.4.0
+python-docx            1.2.0
+regex                  2026.1.15
+scikit-learn           1.8.0
+scipy                  1.17.0
+textdistance           4.6.3
+threadpoolctl          3.6.0
+tqdm                   4.67.3
+typing_extensions      4.15.0
+
+C:\Users\JOHNS ANITHA.V>py -m pip hashlib
+ERROR: unknown command "hashlib" - maybe you meant "hash"
+
+C:\Users\JOHNS ANITHA.V>py -m pip hash
+
+Usage:   C:\Users\JOHNS ANITHA.V\AppData\Local\Programs\Python\Python313\python.exe -m pip hash [options] <file> ...
+
+
+C:\Users\JOHNS ANITHA.V>py -m pip os
+ERROR: unknown command "os"
+
+C:\Users\JOHNS ANITHA.V>cd python_check python verify_documents.py
+The system cannot find the path specified.
+
+C:\Users\JOHNS ANITHA.V>cd C:\xampp\htdocs\project-1\python_check py verify_documents.py
+The system cannot find the path specified.
+
+C:\Users\JOHNS ANITHA.V>>cd python_check python verify_documents.py
+'python_check' is not recognized as an internal or external command,
+operable program or batch file.
+
+C:\Users\JOHNS ANITHA.V>The system cannot find the path specified.
+'The' is not recognized as an internal or external command,
+operable program or batch file.
+
+C:\Users\JOHNS ANITHA.V>
+C:\Users\JOHNS ANITHA.V>dir C:\xampp\htdocs
+ Volume in drive C is Windows
+ Volume Serial Number is 1C89-F812
+
+ Directory of C:\xampp\htdocs
+
+16-12-2025  01:29 PM    <DIR>          .
+02-07-2025  02:27 AM    <DIR>          ..
+15-12-2025  12:06 AM    <DIR>          EX
+11-12-2025  01:13 AM    <DIR>          New folder
+10-02-2026  11:31 AM    <DIR>          project-1
+01-12-2025  01:07 PM    <DIR>          sample
+               0 File(s)              0 bytes
+               6 Dir(s)  199,948,111,872 bytes free
+
+C:\Users\JOHNS ANITHA.V>dir C:\xampp\htdocs\project-1
+ Volume in drive C is Windows
+ Volume Serial Number is 1C89-F812
+
+ Directory of C:\xampp\htdocs\project-1
+
+10-02-2026  11:31 AM    <DIR>          .
+16-12-2025  01:29 PM    <DIR>          ..
+19-01-2026  04:44 AM             4,079 admin.php
+30-01-2026  10:41 AM             1,292 home.php
+17-12-2025  01:08 AM             2,589 login.php
+10-02-2026  11:46 AM             3,196 manager.php
+10-02-2026  10:42 AM             4,284 manager_dashboard.php
+09-02-2026  08:55 PM             2,730 my_documents.php
+22-01-2026  12:02 PM             2,937 newadmin.php
+21-01-2026  07:20 AM             1,288 newhome.php
+21-01-2026  07:59 AM             2,626 newlogin.php
+10-02-2026  09:02 AM             4,207 newmanager.php
+30-01-2026  10:46 AM             2,654 newreg.php
+10-02-2026  10:11 AM    <DIR>          python_check
+17-12-2025  01:06 AM             2,951 register.php
+09-02-2026  09:54 PM             2,161 staff_dashboard.php
+10-02-2026  09:46 AM               363 update_status.php
+09-02-2026  10:01 PM    <DIR>          uploads
+09-02-2026  10:02 PM             2,435 upload_documents.php
+09-02-2026  10:02 PM             1,230 view_documents.php
+              16 File(s)         41,022 bytes
+               4 Dir(s)  199,947,255,808 bytes free
+
+C:\Users\JOHNS ANITHA.V>py C:\xampp\htdocs\project-1\python_check\verify_documents.py
+Traceback (most recent call last):
+  File "C:\Users\JOHNS ANITHA.V\AppData\Local\Programs\Python\Python313\Lib\site-packages\mysql\connector\connection_cext.py", line 354, in _open_connection
+    self._cmysql.connect(**cnx_kwargs)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+_mysql_connector.MySQLInterfaceError: Can't connect to MySQL server on 'localhost:3306' (10061)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\xampp\htdocs\project-1\python_check\verify_documents.py", line 7, in <module>
+    db = mysql.connector.connect(
+        host="localhost",
+    ...<2 lines>...
+        database="digital"
+    )
+  File "C:\Users\JOHNS ANITHA.V\AppData\Local\Programs\Python\Python313\Lib\site-packages\mysql\connector\pooling.py", line 322, in connect
+    return CMySQLConnection(*args, **kwargs)
+  File "C:\Users\JOHNS ANITHA.V\AppData\Local\Programs\Python\Python313\Lib\site-packages\mysql\connector\connection_cext.py", line 142, in __init__
+    self.connect(**kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\JOHNS ANITHA.V\AppData\Local\Programs\Python\Python313\Lib\site-packages\mysql\connector\abstracts.py", line 1604, in connect
+    self._open_connection()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\JOHNS ANITHA.V\AppData\Local\Programs\Python\Python313\Lib\site-packages\mysql\connector\connection_cext.py", line 360, in _open_connection
+    raise get_mysql_exception(
+        err.errno, msg=err.msg, sqlstate=err.sqlstate
+    ) from err
+mysql.connector.errors.DatabaseError: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (10061)
+
+C:\Users\JOHNS ANITHA.V>python verify_documents.py
+Python was not found; run without arguments to install from the Microsoft Store, or disable this shortcut from Settings > Apps > Advanced app settings > App execution aliases.
+
+C:\Users\JOHNS ANITHA.V>cd C:\xampp\htdocs\project-1\python_check
+
+C:\xampp\htdocs\project-1\python_check>py verify_documents.py
+Traceback (most recent call last):
+  File "C:\Users\JOHNS ANITHA.V\AppData\Local\Programs\Python\Python313\Lib\site-packages\mysql\connector\connection_cext.py", line 354, in _open_connection
+    self._cmysql.connect(**cnx_kwargs)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+_mysql_connector.MySQLInterfaceError: Can't connect to MySQL server on 'localhost:3306' (10061)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\xampp\htdocs\project-1\python_check\verify_documents.py", line 7, in <module>
+    db = mysql.connector.connect(
+        host="localhost",
+    ...<2 lines>...
+        database="digital"
+    )
+  File "C:\Users\JOHNS ANITHA.V\AppData\Local\Programs\Python\Python313\Lib\site-packages\mysql\connector\pooling.py", line 322, in connect
+    return CMySQLConnection(*args, **kwargs)
+  File "C:\Users\JOHNS ANITHA.V\AppData\Local\Programs\Python\Python313\Lib\site-packages\mysql\connector\connection_cext.py", line 142, in __init__
+    self.connect(**kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\JOHNS ANITHA.V\AppData\Local\Programs\Python\Python313\Lib\site-packages\mysql\connector\abstracts.py", line 1604, in connect
+    self._open_connection()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\JOHNS ANITHA.V\AppData\Local\Programs\Python\Python313\Lib\site-packages\mysql\connector\connection_cext.py", line 360, in _open_connection
+    raise get_mysql_exception(
+        err.errno, msg=err.msg, sqlstate=err.sqlstate
+    ) from err
+mysql.connector.errors.DatabaseError: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (10061)
+
+C:\xampp\htdocs\project-1\python_check>py verify_documents.py
+Traceback (most recent call last):
+  File "C:\Users\JOHNS ANITHA.V\AppData\Local\Programs\Python\Python313\Lib\site-packages\mysql\connector\connection_cext.py", line 354, in _open_connection
+    self._cmysql.connect(**cnx_kwargs)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+_mysql_connector.MySQLInterfaceError: Can't connect to MySQL server on 'localhost:3306' (10061)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\xampp\htdocs\project-1\python_check\verify_documents.py", line 7, in <module>
+    db = mysql.connector.connect(
+        host="localhost",
+    ...<2 lines>...
+        database="digital"
+    )
+  File "C:\Users\JOHNS ANITHA.V\AppData\Local\Programs\Python\Python313\Lib\site-packages\mysql\connector\pooling.py", line 322, in connect
+    return CMySQLConnection(*args, **kwargs)
+  File "C:\Users\JOHNS ANITHA.V\AppData\Local\Programs\Python\Python313\Lib\site-packages\mysql\connector\connection_cext.py", line 142, in __init__
+    self.connect(**kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\JOHNS ANITHA.V\AppData\Local\Programs\Python\Python313\Lib\site-packages\mysql\connector\abstracts.py", line 1604, in connect
+    self._open_connection()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\JOHNS ANITHA.V\AppData\Local\Programs\Python\Python313\Lib\site-packages\mysql\connector\connection_cext.py", line 360, in _open_connection
+    raise get_mysql_exception(
+        err.errno, msg=err.msg, sqlstate=err.sqlstate
+    ) from err
+mysql.connector.errors.DatabaseError: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (10061)
+
+C:\xampp\htdocs\project-1\python_check>py verify_documents.py
+[OK] 1770654679_six2.pdf → 7 pages
+[INSERTED] 1770654679_six2.pdf verified & saved
+
+✅ Document verification completed.
+
+C:\xampp\htdocs\project-1\python_check>SHOW INDEX FROM documents;
+'SHOW' is not recognized as an internal or external command,
+operable program or batch file.
+
+C:\xampp\htdocs\project-1\python_check>py verify_documents.py
+[ALERT] Duplicate found → 1770654679_six2.pdf
+
+✅ Document verification completed.
+
+C:\xampp\htdocs\project-1\python_check>py -m pip list
+Package                Version
+---------------------- ---------
+cffi                   2.0.0
+charset-normalizer     3.4.4
+click                  8.3.1
+colorama               0.4.6
+cryptography           46.0.5
+joblib                 1.5.3
+lxml                   6.0.2
+mysql-connector-python 9.6.0
+nltk                   3.9.2
+numpy                  2.4.2
+pdfminer.six           20251230
+pdfplumber             0.11.9
+pillow                 12.1.1
+pip                    25.0.1
+pycparser              3.0
+PyPDF2                 3.0.1
+pypdfium2              5.4.0
+python-docx            1.2.0
+regex                  2026.1.15
+scikit-learn           1.8.0
+scipy                  1.17.0
+textdistance           4.6.3
+threadpoolctl          3.6.0
+tqdm                   4.67.3
+typing_extensions      4.15.0
+
+C:\xampp\htdocs\project-1\python_check>^A
+
+C:\xampp\htdocs\project-1\python_check>
